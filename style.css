@@ -204,7 +204,7 @@ transition: 0.3s ease;
 
 /* Button Hover */
 .card-content a:hover {
-    background-color: #4f46e5;
+    background-color: #e54ed4;
     transform: scale(1.05);
 }
 
